@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.tech-section h2 {
+    font-weight: 300;
+    margin-top: 40px;
+}
+
+.tech-section h1 {
+    margin: 5px 0;
+}
+
+.subtitle {
+    color: #666;
+    max-width: 550px;
+    margin: 10px auto 40px;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+
+.card-left {
+    margin-top: 60px;
+}
+
+.card-right {
+    margin-top: 60px;
+}
+
+
+.middle-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.card {
+    width: 260px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+    max-width: 200px;
+}
+
+.icon {
+    width: 60px;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+}
+
+
+.teal { border-top: 4px solid #02c8c8; }
+.red { border-top: 4px solid #f24545; }
+.yellow { border-top: 4px solid #f2a71b; }
+.blue { border-top: 4px solid #2d8dfc; }
